@@ -1,0 +1,52 @@
+/* Suche in der Kopfzeile von 4everDry. Nutzt die Farben und Maße aus main.css. */
+.suche-knopf{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:2.25rem;height:2.25rem;padding:0;border:1px solid var(--blue);border-radius:999px;background:var(--white);color:var(--blue);cursor:pointer}
+.suche-knopf:hover,.suche-knopf[aria-expanded=true]{background:var(--blue-soft);color:var(--blue-deep)}
+.suche-knopf:focus-visible,.suche-feld input:focus-visible,.suche-zu:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+.suche-panel{position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 6rem);max-height:calc(100dvh - 6rem);overflow-y:auto;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+.suche-panel[hidden]{display:none}
+.suche-innen{width:min(var(--max),calc(100% - 2.5rem));margin-inline:auto;padding:1.1rem 0 1.4rem}
+
+.suche-feld{display:flex;gap:.6rem;align-items:center}
+.suche-feld input{flex:1;min-width:0;padding:.7rem 1.1rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-size:1rem}
+.suche-feld input:focus{border-color:var(--blue);background:var(--white)}
+.suche-zu,.suche-feld button[type=submit]{flex:0 0 auto;padding:.6rem 1rem;border:1px solid var(--blue);border-radius:999px;background:var(--white);color:var(--blue);font:inherit;font-size:.92rem;font-weight:600;cursor:pointer}
+.suche-zu:hover{background:var(--blue-soft);color:var(--blue-deep)}
+.suche-feld button[type=submit]{background:var(--blue);color:var(--white)}
+.suche-feld button[type=submit]:hover{background:var(--blue-deep)}
+
+.suche-status{min-height:1.2rem;margin:.8rem 0 0;color:var(--muted);font-size:.9rem}
+.suche-liste{list-style:none;margin:.4rem 0 0;padding:0}
+.suche-liste li{margin:0}
+.suche-treffer{display:block;padding:.65rem .8rem;border-radius:10px;color:var(--ink);text-decoration:none}
+.suche-treffer strong{display:block;color:var(--blue-deep);font-weight:700;line-height:1.35}
+.suche-treffer em{display:inline-block;margin:.15rem 0;padding:.05rem .5rem;border-radius:999px;background:var(--blue-soft);color:var(--blue-deep);font-size:.75rem;font-style:normal;font-weight:600}
+.suche-treffer span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:.15rem;color:var(--slate);font-size:.9rem;line-height:1.45}
+.suche-treffer:hover,.suche-treffer.ist-aktiv,.suche-alle:hover,.suche-alle.ist-aktiv,.suche-abschnitt.ist-aktiv{background:var(--blue-soft)}
+.suche-abschnitt{display:inline-block;margin:0 0 .3rem .8rem;padding:.15rem .6rem;border-radius:999px;color:var(--blue);font-size:.85rem;font-weight:600;text-decoration:none}
+.suche-abschnitt:hover{background:var(--blue-soft);color:var(--blue-deep)}
+.suche-alle{display:inline-block;margin-top:.4rem;padding:.5rem .8rem;border-radius:10px;color:var(--blue);font-weight:600;text-decoration:none}
+.suche-vorschlaege{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;padding:.4rem .2rem;color:var(--muted);font-size:.9rem}
+.suche-vorschlaege button{padding:.35rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--blue-deep);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.suche-vorschlaege button:hover{border-color:var(--blue);background:var(--blue-soft)}
+
+.suche-seite{max-width:42rem;padding:1.5rem 0 4rem}
+.suche-seite .suche-feld input{padding:.8rem 1.2rem}
+
+@media(min-width:1280px){
+.header-inner{gap:1rem}
+.nav{gap:.2rem .85rem}
+}
+@media(min-width:681px) and (max-width:1279px){
+.suche-knopf{width:2rem;height:2rem}
+.suche-knopf svg{width:17px;height:17px}
+}
+@media(max-width:680px){
+.header-inner{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"logo suche cart" "partner partner partner" "nav nav nav"}
+.suche-knopf{grid-area:suche}
+.header.suche-offen{-webkit-backdrop-filter:none;backdrop-filter:none}
+.suche-panel{position:fixed;inset:0;max-height:none;height:100vh;height:100dvh;box-shadow:none}
+.suche-innen{width:calc(100% - 2rem);padding:.9rem 0 2rem}
+body.suche-sperre{overflow:hidden}
+body.suche-sperre #gp-wally{display:none}
+}
