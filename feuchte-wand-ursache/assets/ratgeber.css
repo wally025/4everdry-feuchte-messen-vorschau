@@ -1,0 +1,64 @@
+/* Ratgeber-Unterseiten – Ergänzung zum Live-Design (main.css bleibt unverändert) */
+.rg-krumen{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem}
+.rg-krumen a{color:var(--muted)}
+.rg-kopf{padding:3rem 0 1.5rem}
+.rg-kopf h1{font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.12;max-width:20em;margin-bottom:1rem}
+.rg-kopf .lead{max-width:44rem}
+.rg-wrap{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:3rem;align-items:start;padding-bottom:3rem}
+.rg-toc{position:sticky;top:5.5rem;font-size:.9rem;border-left:3px solid var(--blue-soft);padding-left:1rem}
+.rg-toc strong{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:.5rem}
+.rg-toc ol{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.rg-toc a{color:var(--slate);text-decoration:none}
+.rg-toc a:hover{color:var(--blue)}
+.rg-text{max-width:46rem;min-width:0}
+.rg-text h2{margin:2.8rem 0 .8rem;scroll-margin-top:5.5rem;line-height:1.2}
+.rg-text h2:first-child{margin-top:0}
+.rg-text h3{font-size:1.25rem;margin:2rem 0 .6rem;scroll-margin-top:5.5rem;line-height:1.3}
+.rg-text p,.rg-text li{color:var(--slate)}
+.rg-text ul{padding-left:1.25rem}
+.rg-text li{margin:.3rem 0}
+.rg-text strong{color:var(--ink)}
+.rg-text blockquote{margin:1.6rem 0;padding:1rem 1.2rem;background:var(--blue-soft);border-left:4px solid var(--blue);border-radius:0 12px 12px 0}
+.rg-text blockquote p{margin:0;color:var(--ink)}
+.rg-tabelle{overflow-x:auto;margin:1.4rem 0;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.rg-tabelle table{border-collapse:collapse;width:100%;font-size:.95rem}
+.rg-tabelle th,.rg-tabelle td{text-align:left;vertical-align:top;padding:.7rem .9rem;border-bottom:1px solid var(--line)}
+.rg-tabelle th{background:var(--blue-soft);color:var(--ink);font-size:.82rem;letter-spacing:.04em}
+.rg-tabelle tr:last-child td{border-bottom:0}
+.rg-bilder{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.6rem 0;align-items:start}
+.rg-bilder.einzeln{grid-template-columns:minmax(0,34rem)}
+.rg-bilder figure{margin:0;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.6rem;box-shadow:var(--shadow)}
+.rg-bilder img{width:100%;height:auto;border-radius:8px}
+.rg-bilder figcaption{padding:.1rem .3rem .2rem}
+.rg-platzhalter{margin:2rem 0;padding:1.2rem 1.3rem;border:2px dashed #d9a400;background:#fffaf0;border-radius:14px}
+.rg-platzhalter .tag{display:inline-block;background:#d9a400;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem}
+.rg-platzhalter h3{margin:.2rem 0 .3rem}
+.rg-platzhalter p{margin:0;color:var(--muted)}
+.rg-kontakt{margin:2.2rem 0;padding:1.6rem;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.rg-kontakt h2{margin-top:0}
+.rg-kontakt .btn{margin-top:.4rem}
+.btn-platzhalter{outline:3px dashed #d9a400;outline-offset:3px}
+.rg-kontakt .fine{margin:.9rem 0 0}
+.rg-faq h2+p{margin-top:0}
+@media(max-width:980px){
+  .rg-wrap{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  .rg-toc{position:static;border-left:0;padding:1rem;background:var(--white);border:1px solid var(--line);border-radius:12px}
+  .rg-toc ol{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .rg-kopf{padding:1.8rem 0 1rem}
+  .rg-text h2{margin-top:2.2rem}
+  .rg-tabelle table{font-size:.88rem}
+  .rg-tabelle th,.rg-tabelle td{padding:.6rem .65rem}
+  .rg-kontakt{padding:1.2rem}
+}
+.rg-kopf h1,.rg-text h2,.rg-text h3,.rg-text h4{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;word-break:normal}
+.rg-bilder figcaption{color:var(--muted);font-size:.85rem;text-align:left;margin-top:.5rem}
+.rg-bilder.untereinander{grid-template-columns:minmax(0,1fr)}
+
+/* Sprungmarken: Ziel unter dem klebrigen Kopf halten (wie Entscheidungshilfe). */
+@media(max-width:680px){
+  .rg-text h2,.rg-text h3,.rg-text h4,.rg-kontakt,#kontakt,#inhalt{scroll-margin-top:13.25rem}
+}
+.rg-bilder picture{display:block}
+@media (min-width:870px) and (max-width:1279px){.header-inner{gap:.85rem}.nav{gap:.12rem .55rem}.nav a{font-size:.86rem;padding:.3rem 0}}
